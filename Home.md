@@ -7,8 +7,10 @@ It is now time to design a more accurate and reusable clamp system. The idea is 
 And of course the system will have to be as simple and economical as possible ... which will prove to be quite complicated!
 <p align="center"><img src="/echopen-foundation/echolab_chuck/blob/main/docs/schematic.drawio.png" alt="Project picture" width="50%" /></p>
 
-# To Start, some failures
+# To Start, some failures...
 
 |   |   |   |
 |---|---|---|
 | ![thingiverse_chuck](/echopen-foundation/echolab_chuck/blob/main/mechanics/thingiverse_chuck/look@me.jpg)  | ![thingiverse_chuck](/echopen-foundation/echolab_chuck/blob/main/docs/img/20201206_131354.jpg)  | A very well designed model from https://www.thingiverse.com/thing:2670620 but a little too oversized for our needs, too heavy and complicated to realize. |
+| ![clamp_threaded](/echopen-foundation/echolab_chuck/blob/main/mechanics/clamp_threaded/look@me.jpg)  | ![clamp_threaded](/echopen-foundation/echolab_chuck/blob/main/docs/img/20201208_103710.jpg)  | This clamp is simple but the pinch does not work very well because the thread is cylindrical and should have been conical. We observe a pivoting of the jaws in contact with the transducer that tends to eject it when clamping. Moreover this model is light but rather bulky. |
+| ![clampm](/echopen-foundation/echolab_chuck/blob/main/mechanics/clamp/look@me.jpg)  | ![clamp](/echopen-foundation/echolab_chuck/blob/main/docs/img/20201208_103710.jpg)  | This clamp adds a helical ring which ensures the clamping in 1/3 of turn. We also have a system of double blades that form a parallelogram avoiding the rotation of the jaws but unfortunately the constraints are very important on these spring blades which tend to break quickly.|
