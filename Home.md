@@ -16,3 +16,10 @@ And of course the system will have to be as simple and economical as possible ..
 | ![clamp](/echopen-foundation/echolab_chuck/blob/main/mechanics/clamp/look@me.jpg)  | ![clamp](/echopen-foundation/echolab_chuck/blob/main/docs/img/IMG_20210109_193054.jpg)  | This clamp adds a helical ring which ensures the clamping in 1/3 of turn. We also have a system of double blades that form a parallelogram avoiding the rotation of the jaws but unfortunately the constraints are very important on these spring blades which tend to break quickly.  Sources : [Github](https://github.com/echopen-foundation/echolab_chuck/tree/main/mechanics/clamp)|
 | ![flat_clamp](/echopen-foundation/echolab_chuck/blob/main/mechanics/flat_clamp/look@me.jpg)  | ![clamp](/echopen-foundation/echolab_chuck/blob/main/docs/img/20201214_153558.jpg)  | With this system we replace with radial spring blades to have something more compact and lighter. Still having problems with the clamping ring that deforms the jaws irregularly when it is turned to clamp the transducer. On the other hand, the ball and magnet system is interesting (the clamp remains so light)..  Sources : [Github](https://github.com/echopen-foundation/echolab_chuck/tree/main/mechanics/flat_clamp)|
 
+# And the winner is ...
+For the moment ...
+
+<p align="center"><img src="/echopen-foundation/echolab_chuck/blob/main/mechanics/clamp_simple/look@me.jpg" alt="Simple clamp" width="30%" /></p>
+
+We have reinforced the spring blades to avoid deformation and replaced the clamping ring with a simple elastic band.
+
