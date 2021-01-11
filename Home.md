@@ -23,6 +23,8 @@ For the moment ...
 
 We have reinforced the spring blades to avoid deformation and replaced the clamping ring with a simple elastic band.
 
+<h1 align="center">WIP ...</p>
+
 # Tools
 
 For these models we used :
@@ -31,5 +33,3 @@ For these models we used :
 * The 3D resin printer ([MSLA Resin 3D Printer](/echopen-foundation/echolab_home/wiki/Msla3dPrinter))
 * A tough engineering resin with standard settings ([MSLA Resin 3D Printer](/echopen-foundation/echolab_home/wiki/Msla3dPrinter#SirayaBlu))
 * Magnetic spherical plain bearings ([Round Screw Ball + Round Magnetic Bracket](https://www.aliexpress.com/item/32590165059.html?spm=a2g0s.9042311.0.0.1a304c4dF6IWDk))
-
-https://github.com/echopen-foundation/echolab_chuck/wiki/Home/_edit#tools
