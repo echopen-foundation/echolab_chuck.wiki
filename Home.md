@@ -7,7 +7,7 @@ It is now time to design a more accurate and reusable clamp system. The idea is 
 And of course the system will have to be as simple and economical as possible ... which will prove to be quite complicated!
 <p align="center"><img src="/echopen-foundation/echolab_chuck/blob/main/docs/schematic.drawio.png" alt="Project picture" width="50%" /></p>
 
-# To Start, some failures...
+# To Start, some fails...
 
 |   |   |   |
 |---|---|---|
